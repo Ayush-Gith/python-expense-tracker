@@ -155,6 +155,7 @@ def monthly_report():
 
     if not selected_expenses:
         print(f"No expenses found for {month}.")
+        print("Try selecting another month.")
         return
 
     category_totals = database.monthly_category_totals(month)
