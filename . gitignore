@@ -1,0 +1,23 @@
+# Personal expense records
+expenses.json
+expenses.db
+*.db
+*.sqlite
+*.sqlite3
+
+# CSV reports
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Pytest cache
+.pytest_cache/
+
+# Environment variables
+.env
